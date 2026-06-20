@@ -1,0 +1,57 @@
+# InvestAI
+
+> Multi-agent investment advisor that reads a bank statement and builds a portfolio around your actual cash flow.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+
+## What it does
+
+Most retail investors get generic advice that ignores what their money is actually doing. InvestAI reads a raw bank statement, pulls out income and spending patterns, and builds a portfolio that respects the user's real constraints.
+
+It runs as a multi-agent pipeline: separate agents handle extraction, analysis, and allocation, and they validate each other's output before anything reaches the user. The final allocation comes with the reasoning behind it, so it's explainable instead of a black box.
+
+## Demo
+
+<!-- Add a screenshot or short GIF. Put the file in docs/ and uncomment the line below. -->
+<!-- ![InvestAI walkthrough](docs/demo.gif) -->
+
+_Screenshot / demo GIF coming soon._
+
+## How it works
+
+1. **Statement parsing** — extracts transactions, income, and recurring spend from an uploaded statement.
+2. **Profile agent** — turns raw transactions into a cash-flow profile and risk envelope.
+3. **Allocation agent** — proposes an allocation that fits the available surplus and constraints.
+4. **Validation agent** — checks the allocation against the profile and flags anything inconsistent before it's shown.
+
+## Stack
+
+Python · LangGraph (agent orchestration) · LangChain · an LLM backend (Hugging Face / API) · PyTorch.
+
+## Results
+
+<!-- Replace with a real number you can stand behind. Good things to measure here:
+     - % of test statements parsed correctly
+     - how often the validation agent catches a bad allocation
+     - end-to-end latency per statement
+   Don't invent a number. -->
+
+_Add a real metric here once measured (e.g. statement-parsing accuracy on a held-out set, or validation catch rate)._
+
+## Running it
+
+```bash
+git clone https://github.com/oa07610/InvestAI.git
+cd InvestAI
+pip install -r requirements.txt
+cp .env.example .env   # add your model/API keys here — never commit the real .env
+python app.py
+```
+
+## Notes
+
+Built as a demonstration of multi-agent design, not financial advice. MIT licensed.

@@ -1,0 +1,34 @@
+{
+  "screenshots": [
+    {
+      "title": "Statement Upload",
+      "caption": "Users upload transaction statements from various sources and formats.",
+      "src": "./assets/screenshots/upload.svg"
+    },
+    {
+      "title": "Dashboard Onboarding",
+      "caption": "Public visitors see how users choose data source and enter analysis flow.",
+      "src": "./assets/screenshots/dashboard.svg"
+    },
+    {
+      "title": "Insights Deep Analysis",
+      "caption": "Behavioral insights with persona summary and savings opportunities.",
+      "src": "./assets/screenshots/insights.svg"
+    },
+    {
+      "title": "Invest Agent Pipeline",
+      "caption": "Stage-by-stage pipeline progression and final portfolio explanation.",
+      "src": "./assets/screenshots/invest.svg"
+    },
+    {
+      "title": "Investment Recommendation",
+      "caption": "Evidence-backed recommendation with expected return, risk, and allocation details.",
+      "src": "./assets/screenshots/invest2.svg"
+    },
+    {
+      "title": "Chat Follow-ups",
+      "caption": "Context-aware Q&A on recommendations, risk, and allocation choices.",
+      "src": "./assets/screenshots/chat.svg"
+    }
+  ]
+}

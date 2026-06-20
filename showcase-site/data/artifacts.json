@@ -1,0 +1,117 @@
+{
+  "packs": [
+    {
+      "id": "input_profile",
+      "title": "Input Profile Snapshot",
+      "description": "User and preference data entering the recommendation pipeline.",
+      "data": {
+        "user_id": 1,
+        "currency": "AED",
+        "goal": "growth",
+        "horizon_years": 5,
+        "halal_preference": true,
+        "monthly_contribution": 3200,
+        "risk_band": "moderate",
+        "constraints": {
+          "max_equity_pct": 60,
+          "min_cash_pct": 5,
+          "max_single_position_pct": 35
+        }
+      }
+    },
+    {
+      "id": "analysis",
+      "title": "Spending Analysis Output",
+      "description": "Aggregated financial behavior from parsed transaction history.",
+      "data": {
+        "total_income": 328400,
+        "total_spending": 246100,
+        "surplus_amount": 82300,
+        "savings_rate": 25.06,
+        "recommended_investment": 69300,
+        "currency": "AED",
+        "monthly_breakdown": [
+          { "month": "2025-09", "income": 54800, "spending": 40300, "surplus": 14500 },
+          { "month": "2025-10", "income": 54100, "spending": 41800, "surplus": 12300 },
+          { "month": "2025-11", "income": 55200, "spending": 39900, "surplus": 15300 }
+        ]
+      }
+    },
+    {
+      "id": "recommendation",
+      "title": "Portfolio Recommendation",
+      "description": "Validated portfolio payload after builder + constraint checks.",
+      "data": {
+        "summary": "Balanced growth portfolio with halal-compliant core and inflation hedge exposure.",
+        "expected_annual_return": 0.084,
+        "portfolio": [
+          {
+            "ticker": "SPUS",
+            "asset_name": "SP Funds S&P 500 Sharia Industry Exclusions ETF",
+            "asset_type": "equity_etf",
+            "percentage": 35,
+            "role": "core_growth",
+            "is_halal": true
+          },
+          {
+            "ticker": "HLAL",
+            "asset_name": "Wahed FTSE USA Shariah ETF",
+            "asset_type": "equity_etf",
+            "percentage": 25,
+            "role": "diversified_us",
+            "is_halal": true
+          },
+          {
+            "ticker": "IAU",
+            "asset_name": "iShares Gold Trust",
+            "asset_type": "commodity_etf",
+            "percentage": 15,
+            "role": "hedge",
+            "is_halal": true
+          },
+          {
+            "ticker": "SPSK",
+            "asset_name": "SP Funds Dow Jones Global Sukuk ETF",
+            "asset_type": "sukuk_etf",
+            "percentage": 25,
+            "role": "stability_income",
+            "is_halal": true
+          }
+        ],
+        "validation": {
+          "weights_sum_to_100": true,
+          "single_position_limit_ok": true,
+          "risk_band_alignment": true
+        }
+      }
+    },
+    {
+      "id": "insights",
+      "title": "Insights Response",
+      "description": "Persona-style behavior analysis and actionable monthly savings ideas.",
+      "data": {
+        "persona": {
+          "archetype": "Structured Optimizer",
+          "financial_health_score": 71,
+          "monthly_savings_potential": 2100,
+          "top_savings_actions": [
+            { "action": "Cap food delivery spend to weekly budget", "monthly_impact": 700 },
+            { "action": "Consolidate duplicate subscription plans", "monthly_impact": 450 },
+            { "action": "Shift recurring discretionary purchases to monthly batch", "monthly_impact": 350 }
+          ]
+        },
+        "insights_count": 10,
+        "generated_at": "2026-03-28T11:06:00Z"
+      }
+    },
+    {
+      "id": "chat",
+      "title": "Chat Follow-up",
+      "description": "Example answer generated when user asks why gold is included.",
+      "data": {
+        "user": "Why do we hold gold in this portfolio?",
+        "assistant": "Gold is included as a risk hedge against inflation and geopolitical volatility. In your moderate risk setup, it lowers concentration risk while still keeping the portfolio growth-oriented through equities."
+      }
+    }
+  ]
+}

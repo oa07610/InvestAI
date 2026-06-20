@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# CSV uploads - user data
+uploads/
+*.csv
+
+# Runtime data & caches (keep psx_seed for seeding)
+data/news_cache/
+data/pipeline_cache/
+data/prediction_state.json
+data/psx_predictions_cache.json
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

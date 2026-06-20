@@ -1,0 +1,66 @@
+{
+  "timeline": [
+    {
+      "title": "Input",
+      "description": "User preference bundle and normalized spending summary are loaded from a static snapshot."
+    },
+    {
+      "title": "Profiling",
+      "description": "Deterministic scoring maps user context into a risk band and allocation constraints."
+    },
+    {
+      "title": "Research",
+      "description": "Universe shortlist, macro/news regime, and sentiment cards are attached from cached evidence."
+    },
+    {
+      "title": "Halal Screening",
+      "description": "Deterministic rules classify each instrument as eligible, ineligible, or unknown."
+    },
+    {
+      "title": "Portfolio Build",
+      "description": "Builder proposes weights and the validator enforces hard constraints before final output."
+    }
+  ],
+  "events": [
+    {
+      "delay_ms": 0,
+      "stage": "spending",
+      "message": "Loaded 6-month sanitized transaction snapshot (AED)."
+    },
+    {
+      "delay_ms": 900,
+      "stage": "profiler",
+      "message": "Risk band resolved: moderate. Constraints assembled (max_equity=60%, max_single=35%)."
+    },
+    {
+      "delay_ms": 1300,
+      "stage": "researcher",
+      "message": "Universe discovery complete: 25 instruments shortlisted with diversity constraints."
+    },
+    {
+      "delay_ms": 1000,
+      "stage": "researcher",
+      "message": "Market regime summary generated from cached news + sentiment bundles."
+    },
+    {
+      "delay_ms": 900,
+      "stage": "screener",
+      "message": "Halal filter complete: 11 eligible, 7 unknown, 7 ineligible."
+    },
+    {
+      "delay_ms": 1400,
+      "stage": "builder",
+      "message": "Initial allocation drafted (4 instruments) and sent for deterministic validation."
+    },
+    {
+      "delay_ms": 900,
+      "stage": "builder",
+      "message": "Validation passed. Expected annual return=8.4%, est. volatility=12.9%."
+    },
+    {
+      "delay_ms": 600,
+      "stage": "system",
+      "message": "Recommendation completed successfully."
+    }
+  ]
+}

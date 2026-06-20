@@ -1,0 +1,59 @@
+{
+  "summary": "InvestAI combines deterministic financial logic with LLM reasoning through a 4-agent orchestration flow. This public site intentionally uses recorded outputs and static artifacts, while the private deployment handles live data ingestion, model inference, and interactive sessions.",
+  "kpis": [
+    { "value": "4", "label": "Specialized Agents" },
+    { "value": "20", "label": "Brave Query Budget" },
+    { "value": "3", "label": "LLM Failover Providers" },
+    { "value": "0", "label": "Public API Calls" }
+  ],
+  "blocks": [
+    {
+      "tag": "Frontend",
+      "title": "React + Vite Experience",
+      "body": "Dashboard, Insights, Invest, and Chat pages visualize financial state and streamed progress events."
+    },
+    {
+      "tag": "Backend",
+      "title": "FastAPI Orchestration",
+      "body": "A central orchestrator executes profiler, researcher, screener, and builder agents with typed data contracts."
+    },
+    {
+      "tag": "Tooling",
+      "title": "Deterministic Safety Layer",
+      "body": "Risk scoring, constraint validation, halal screening, and fallback allocation logic keep outputs auditable."
+    },
+    {
+      "tag": "Research",
+      "title": "Multi-Signal Evidence",
+      "body": "Market news, instrument metadata, and social sentiment are gathered then filtered with gating rules."
+    },
+    {
+      "tag": "Runtime",
+      "title": "SSE Progress Streaming",
+      "body": "Each stage emits start/update/done events so users can inspect exactly where the pipeline is."
+    },
+    {
+      "tag": "Public Mode",
+      "title": "Static Replay Layer",
+      "body": "This showcase mirrors product behavior using pre-recorded JSON, screenshots, and optional demo video only."
+    }
+  ],
+  "pipeline": [
+    {
+      "name": "1. Client Profiler",
+      "role": "Builds investor profile, risk band, and hard constraints"
+    },
+    {
+      "name": "2. Researcher",
+      "role": "Discovers instruments and compiles evidence cards"
+    },
+    {
+      "name": "3. Halal Screener",
+      "role": "Applies deterministic eligibility/ineligibility rules"
+    },
+    {
+      "name": "4. Portfolio Builder",
+      "role": "Constructs allocation, validates constraints, computes metrics"
+    }
+  ]
+}

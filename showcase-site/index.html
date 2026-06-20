@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>InvestAI Public Showcase</title>
+    <meta
+      name="description"
+      content="Public showcase of InvestAI architecture, workflow, and outputs using static artifacts only."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-grid"></div>
+
+    <header class="topbar shell">
+      <a class="brand" href="#top">InvestAI Showcase</a>
+      <nav class="topnav">
+        <a href="#architecture">Architecture</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#tour">Product Tour</a>
+        <a href="#artifacts">Artifacts</a>
+      </nav>
+      <a class="pill-link" href="#access">Full Access</a>
+    </header>
+
+    <main id="top" class="shell stack-40">
+      <section class="hero card card-hero">
+        <div class="badge-row">
+          <span class="badge">Static Mode</span>
+          <span class="badge">Demo</span>
+          <span class="badge">Recorded Workflow</span>
+        </div>
+
+        <h1>InvestAI, explained end-to-end.</h1>
+        <p>
+          This showcase uses recorded outputs, curated screenshots, and architecture narratives.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#workflow">See Workflow Replay</a>
+          <a class="btn" href="#tour">Open Product Tour</a>
+        </div>
+
+        <div class="kpi-grid" id="kpi-grid"></div>
+      </section>
+
+      <section id="architecture" class="stack-20">
+        <div class="section-head">
+          <h2>Architecture Brief</h2>
+          <p>Public summary of how the system works internally.</p>
+        </div>
+
+        <div class="card architecture-text">
+          <p id="architecture-summary"></p>
+        </div>
+
+        <div class="arch-grid" id="architecture-grid"></div>
+
+        <div class="card pipeline-card">
+          <h3>4-Agent Pipeline</h3>
+          <div class="pipeline" id="pipeline-list"></div>
+        </div>
+      </section>
+
+      <section id="workflow" class="stack-20">
+        <div class="section-head">
+          <h2>Workflow Replay</h2>
+          <p>Simulated stream events from a recorded run, fully local.</p>
+        </div>
+
+        <div class="replay-layout">
+          <div class="card">
+            <div class="inline-head">
+              <h3>Scenario Timeline</h3>
+              <div class="inline-actions">
+                <button id="replay-btn" class="btn btn-sm">Replay</button>
+                <button id="replay-fast-btn" class="btn btn-sm">Replay 2x</button>
+                <button id="replay-clear-btn" class="btn btn-sm">Clear</button>
+              </div>
+            </div>
+            <ol class="timeline" id="timeline"></ol>
+          </div>
+
+          <div class="card terminal-card">
+            <h3>Streamed Stage Events</h3>
+            <div id="event-stream" class="event-stream"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="tour" class="stack-20">
+        <div class="section-head">
+          <h2>Product Tour</h2>
+        </div>
+
+        <div class="tour-tabs">
+          <button class="tab-btn active" data-tab="screenshots">Screenshots</button>
+          <button class="tab-btn" data-tab="video">Video</button>
+        </div>
+
+        <div class="tab-content active" id="tab-screenshots">
+          <div class="gallery" id="gallery"></div>
+        </div>
+
+        <div class="tab-content" id="tab-video">
+          <div class="card video-wrap">
+            <video id="demo-video" controls preload="metadata" poster="./assets/screenshots/cover.svg">
+              <source src="./assets/video/investai-demo.mp4" type="video/mp4" />
+            </video>
+            <!-- <p class="muted" id="video-help">
+              Add your recording at <code>showcase-site/assets/video/investai-demo.mp4</code> to enable playback.
+            </p> -->
+          </div>
+        </div>
+      </section>
+
+      <section id="artifacts" class="stack-20">
+        <div class="section-head">
+          <h2>Input / Output Artifacts</h2>
+          <p>Static example payloads that represent real product responses.</p>
+        </div>
+
+        <div class="artifact-layout">
+          <div class="card">
+            <h3>Artifact Packs</h3>
+            <div id="artifact-list" class="artifact-list"></div>
+          </div>
+
+          <div class="card code-card">
+            <div class="inline-head">
+              <h3 id="artifact-title">Select an artifact</h3>
+              <button id="copy-json-btn" class="btn btn-sm">Copy JSON</button>
+            </div>
+            <pre id="artifact-json" class="codeblock">{
+  "hint": "Choose an artifact to inspect JSON"
+}</pre>
+          </div>
+        </div>
+      </section>
+
+      <section id="access" class="card access-card">
+        <h2>Want Full Interactive Access?</h2>
+        <p>
+          This site is intentionally static for public traffic. For full live functionality (upload, AI generation,
+          interactive chat, real-time pipeline), request private access.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:owais.aijaz@mbzuai.ac.ae">Request Access</a>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="lightbox" class="lightbox">
+      <button id="lightbox-close" class="lightbox-close" aria-label="Close">✕</button>
+      <img id="lightbox-image" alt="Preview" />
+      <p id="lightbox-caption"></p>
+    </dialog>
+
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>

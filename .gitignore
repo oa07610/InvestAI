@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+venv/
+.venv/
+env/
+
+# Environment
+.env
+.env.local
+.env.production.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vercel/
+
+# Database
+*.db
+*.sqlite3
+
+# Docker
+docker-compose.override.yml
+
+# Logs
+*.log
+logs/
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Runtime data & caches
+backend/data/news_cache/
+backend/data/pipeline_cache/
+backend/data/prediction_state.json
+backend/data/psx_predictions_cache.json
+backend/uploads/
+
+# macOS app support (local state)
+Library/
+
+# Claude
+.claude/
+
+# Claude
+.claude/
+RESEARCH_DUMP.md
