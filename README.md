@@ -2,6 +2,7 @@
 
 > Multi-agent investment advisor that reads a bank statement and builds a portfolio around your actual cash flow.
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-online-success?style=flat-square&logo=render&logoColor=white)](https://balanceai-7wtt.onrender.com/)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
@@ -16,10 +17,12 @@ It runs as a multi-agent pipeline: separate agents handle extraction, analysis, 
 
 ## Demo
 
+**▶️ Live showcase: [balanceai-7wtt.onrender.com](https://balanceai-7wtt.onrender.com/)**
+
+> Hosted on Render's free tier, so the first request may take ~30 seconds to wake the service.
+
 <!-- Add a screenshot or short GIF. Put the file in docs/ and uncomment the line below. -->
 <!-- ![InvestAI walkthrough](docs/demo.gif) -->
-
-_Screenshot / demo GIF coming soon._
 
 ## How it works
 
